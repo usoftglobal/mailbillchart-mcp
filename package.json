@@ -9,7 +9,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "mailbillchart-mcp": "./bin/cli.js"
+    "mailbillchart-mcp": "bin/cli.js"
   },
   "files": [
     "bin",
