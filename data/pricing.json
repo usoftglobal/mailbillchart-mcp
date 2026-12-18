@@ -1,0 +1,1740 @@
+{
+  "datasetVersion": "2026-12-06",
+  "source": "https://mailbillchart.com/",
+  "transactionalProviders": [
+    {
+      "slug": "amazon-ses",
+      "name": "Amazon SES",
+      "model": "Pay-as-you-go / Essentials",
+      "freeTierNote": "Covered by general AWS Free Tier credits (up to $200; legacy 3,000/mo SES tier retired for new signups)",
+      "baseMonthlyUsd": 0,
+      "ratePer1000EmailsUsd": 0.1,
+      "essentialsRatePer1000Usd": 0.16,
+      "dedicatedIpMonthlyUsd": 24.95,
+      "logRetentionDays": 0,
+      "tiers": [
+        {
+          "emails": 10000,
+          "monthlyUsd": 1,
+          "note": "$0.10 / 1,000 \u00e0 la carte ($1.60 on SES Essentials)"
+        },
+        {
+          "emails": 50000,
+          "monthlyUsd": 5,
+          "note": "$0.10 / 1,000 ($8.00 on SES Essentials)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 10,
+          "note": "$0.10 / 1,000 ($16.00 on SES Essentials)"
+        },
+        {
+          "emails": 250000,
+          "monthlyUsd": 25,
+          "note": "$0.10 / 1,000"
+        },
+        {
+          "emails": 500000,
+          "monthlyUsd": 50,
+          "note": "$0.10 / 1,000"
+        },
+        {
+          "emails": 1000000,
+          "monthlyUsd": 100,
+          "note": "$0.10 / 1,000"
+        }
+      ],
+      "bestFor": "Lowest raw unit cost ($0.10/1k) for engineering teams managing their own bounce handling & templates."
+    },
+    {
+      "slug": "resend",
+      "name": "Resend",
+      "model": "Developer Tiered + $0.90/1k Overage",
+      "freeTierNote": "3,000 emails/mo free (100 emails/day cap, up to 3 domains)",
+      "baseMonthlyUsd": 20,
+      "ratePer1000EmailsUsd": 0.9,
+      "essentialsRatePer1000Usd": 0.9,
+      "dedicatedIpMonthlyUsd": 30,
+      "logRetentionDays": 30,
+      "tiers": [
+        {
+          "emails": 10000,
+          "monthlyUsd": 20,
+          "note": "Pro plan ($20/mo covers up to 50,000 emails)"
+        },
+        {
+          "emails": 50000,
+          "monthlyUsd": 20,
+          "note": "Pro plan ($20/mo exact cap)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 65,
+          "note": "Pro ($20) + 50k overage @ $0.90/1k (or $90 Scale)"
+        },
+        {
+          "emails": 250000,
+          "monthlyUsd": 200,
+          "note": "Scale $90 (100k) + 150k overage / custom"
+        },
+        {
+          "emails": 500000,
+          "monthlyUsd": 425,
+          "note": "Scale / volume pricing"
+        },
+        {
+          "emails": 1000000,
+          "monthlyUsd": 875,
+          "note": "Enterprise / custom volume"
+        }
+      ],
+      "bestFor": "Modern React Email + TypeScript developer ergonomics with generous 50k emails for $20/mo."
+    },
+    {
+      "slug": "sendgrid",
+      "name": "Twilio SendGrid",
+      "model": "Essentials & Pro Email API Tiers",
+      "freeTierNote": "60-day free trial (100 emails/day; permanent free tier retired)",
+      "baseMonthlyUsd": 19.95,
+      "ratePer1000EmailsUsd": 0.9,
+      "essentialsRatePer1000Usd": 1.3,
+      "dedicatedIpMonthlyUsd": 30,
+      "logRetentionDays": 3,
+      "tiers": [
+        {
+          "emails": 50000,
+          "monthlyUsd": 19.95,
+          "note": "Essentials 50k ($19.95/mo, $1.30/1k overage)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 34.95,
+          "note": "Essentials 100k ($34.95/mo; Pro 100k + dedicated IP is $89.95/mo)"
+        },
+        {
+          "emails": 300000,
+          "monthlyUsd": 249,
+          "note": "Pro 300k ($249/mo, includes 1 dedicated IP)"
+        },
+        {
+          "emails": 700000,
+          "monthlyUsd": 499,
+          "note": "Pro 700k ($499/mo, includes 1 dedicated IP)"
+        },
+        {
+          "emails": 1500000,
+          "monthlyUsd": 799,
+          "note": "Pro 1.5M ($799/mo, includes 1 dedicated IP)"
+        },
+        {
+          "emails": 2500000,
+          "monthlyUsd": 1099,
+          "note": "Pro 2.5M ($1,099/mo, includes 1 dedicated IP)"
+        }
+      ],
+      "bestFor": "High-volume transactional SMTP/API relay with subusers, SSO, and included dedicated IP on Pro tiers."
+    },
+    {
+      "slug": "mailgun",
+      "name": "Mailgun",
+      "model": "Tiered Blocks + $1.10\u2013$1.80/1k Overage",
+      "freeTierNote": "Free trial/sandbox up to 100 emails/day",
+      "baseMonthlyUsd": 15,
+      "ratePer1000EmailsUsd": 1.3,
+      "essentialsRatePer1000Usd": 1.8,
+      "dedicatedIpMonthlyUsd": 59,
+      "logRetentionDays": 5,
+      "tiers": [
+        {
+          "emails": 10000,
+          "monthlyUsd": 15,
+          "note": "Basic 10k ($15/mo, $1.80/1k overage)"
+        },
+        {
+          "emails": 50000,
+          "monthlyUsd": 35,
+          "note": "Foundation 50k ($35/mo, $1.30/1k overage)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 75,
+          "note": "Foundation 100k ($75/mo; Scale starts at $90/mo)"
+        },
+        {
+          "emails": 250000,
+          "monthlyUsd": 215,
+          "note": "Scale 250k tier"
+        },
+        {
+          "emails": 500000,
+          "monthlyUsd": 400,
+          "note": "Scale 500k tier"
+        },
+        {
+          "emails": 1000000,
+          "monthlyUsd": 700,
+          "note": "Scale 1M tier"
+        }
+      ],
+      "bestFor": "High-volume SMTP relay and inbound email parsing routes."
+    },
+    {
+      "slug": "postmark",
+      "name": "Postmark",
+      "model": "Strict Transactional Blocks + High Deliverability",
+      "freeTierNote": "100 emails/mo developer test tier",
+      "baseMonthlyUsd": 15,
+      "ratePer1000EmailsUsd": 1.8,
+      "essentialsRatePer1000Usd": 1.8,
+      "dedicatedIpMonthlyUsd": 50,
+      "logRetentionDays": 45,
+      "tiers": [
+        {
+          "emails": 10000,
+          "monthlyUsd": 15,
+          "note": "Basic 10k ($15/mo; Pro $16.50)"
+        },
+        {
+          "emails": 50000,
+          "monthlyUsd": 55,
+          "note": "Basic 50k ($55/mo; Pro $60.50)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 115,
+          "note": "125k tier ($115/mo Basic; $126.50 Pro)"
+        },
+        {
+          "emails": 250000,
+          "monthlyUsd": 245,
+          "note": "300k tier ($245/mo Basic)"
+        },
+        {
+          "emails": 500000,
+          "monthlyUsd": 455,
+          "note": "700k tier ($455/mo Basic)"
+        },
+        {
+          "emails": 1000000,
+          "monthlyUsd": 695,
+          "note": "1.5M tier ($695/mo Basic)"
+        }
+      ],
+      "bestFor": "Mission-critical password resets, receipts, and strict inbox placement with 45-day message history."
+    },
+    {
+      "slug": "brevo",
+      "name": "Brevo (Transactional & SMTP)",
+      "model": "Send-Volume Tiered (300/day Free Tier)",
+      "freeTierNote": "300 emails/day (~9,000/mo) free forever with unlimited contacts",
+      "baseMonthlyUsd": 9,
+      "ratePer1000EmailsUsd": 1.5,
+      "essentialsRatePer1000Usd": 1.5,
+      "dedicatedIpMonthlyUsd": 21,
+      "logRetentionDays": 30,
+      "tiers": [
+        {
+          "emails": 5000,
+          "monthlyUsd": 9,
+          "note": "Brevo Starter (5k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 10000,
+          "monthlyUsd": 17,
+          "note": "Brevo Starter (10k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 20000,
+          "monthlyUsd": 32,
+          "note": "Brevo Starter (20k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 40000,
+          "monthlyUsd": 46,
+          "note": "Brevo Starter (40k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 60000,
+          "monthlyUsd": 64,
+          "note": "Brevo Starter (60k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 100000,
+          "monthlyUsd": 82,
+          "note": "Brevo Starter (100k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 250000,
+          "monthlyUsd": 249,
+          "note": "Brevo Standard (250k emails/mo, unlimited contacts)"
+        },
+        {
+          "emails": 500000,
+          "monthlyUsd": 429,
+          "note": "Brevo Standard (500k emails/mo, unlimited contacts)"
+        }
+      ],
+      "bestFor": "Mixed transactional + marketing sends billed strictly by email volume rather than contact count."
+    }
+  ],
+  "marketingProviders": [
+    {
+      "slug": "mailchimp",
+      "name": "Mailchimp",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Essentials",
+      "proPlanName": "Standard",
+      "annualDiscountPct": 0,
+      "unsubscribedContactRule": "billed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 250,
+        "monthlyEmails": 500,
+        "dailyEmailCap": 250,
+        "brandedFooter": true,
+        "automationsIncluded": false,
+        "notes": "Free tier capped at 250 contacts and 500 emails/mo (250/day max) with Mailchimp footer."
+      },
+      "overagePolicy": {
+        "type": "per_1000",
+        "overagePer1000Usd": 10,
+        "trapSeverity": "high",
+        "trapSummary": "Bills unsubscribed contacts if not archived, and auto-adds overage blocks when monthly contacts or sends exceed your tier."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": false,
+        "perSmsUsUsd": 0.014,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Requires paid US SMS credits starting around $20/mo for 1,000 credits."
+      },
+      "officialPricingUrl": "https://mailchimp.com/pricing/marketing/",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 13,
+          "entryAnnualMonthlyUsd": 13,
+          "proMonthlyUsd": 20,
+          "proAnnualMonthlyUsd": 20,
+          "entryEmailCap": 5000,
+          "proEmailCap": 6000
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 26.5,
+          "entryAnnualMonthlyUsd": 26.5,
+          "proMonthlyUsd": 45,
+          "proAnnualMonthlyUsd": 45,
+          "entryEmailCap": 15000,
+          "proEmailCap": 18000
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 45,
+          "entryAnnualMonthlyUsd": 45,
+          "proMonthlyUsd": 60,
+          "proAnnualMonthlyUsd": 60,
+          "entryEmailCap": 25000,
+          "proEmailCap": 30000
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 75,
+          "entryAnnualMonthlyUsd": 75,
+          "proMonthlyUsd": 100,
+          "proAnnualMonthlyUsd": 100,
+          "entryEmailCap": 50000,
+          "proEmailCap": 60000
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 110,
+          "entryAnnualMonthlyUsd": 110,
+          "proMonthlyUsd": 135,
+          "proAnnualMonthlyUsd": 135,
+          "entryEmailCap": 100000,
+          "proEmailCap": 120000
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 180,
+          "entryAnnualMonthlyUsd": 180,
+          "proMonthlyUsd": 230,
+          "proAnnualMonthlyUsd": 230,
+          "entryEmailCap": 150000,
+          "proEmailCap": 180000
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 270,
+          "entryAnnualMonthlyUsd": 270,
+          "proMonthlyUsd": 310,
+          "proAnnualMonthlyUsd": 310,
+          "entryEmailCap": 250000,
+          "proEmailCap": 300000
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 385,
+          "entryAnnualMonthlyUsd": 385,
+          "proMonthlyUsd": 450,
+          "proAnnualMonthlyUsd": 450,
+          "entryEmailCap": 500000,
+          "proEmailCap": 600000
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 800,
+          "proAnnualMonthlyUsd": 800,
+          "entryEmailCap": null,
+          "proEmailCap": 1200000
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "klaviyo",
+      "name": "Klaviyo",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Email Plan",
+      "proPlanName": "Marketing Plan (Email + Reviews)",
+      "annualDiscountPct": 0,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 250,
+        "monthlyEmails": 500,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": true,
+        "notes": "Free up to 250 active profiles and 500 monthly emails (includes 150 SMS/MMS credits)."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "high",
+        "trapSummary": "Auto-upgrades your plan immediately if active profiles OR monthly sends exceed your tier\u2014creating sudden jumps like $150 -> $350 between 10k and 15k profiles."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": false,
+        "perSmsUsUsd": 0.012,
+        "includedMonthlySmsOnPro": 0,
+        "note": "US SMS starts at $15/mo for 1,250 credits (~$0.012/SMS), scaling down around $0.009\u2013$0.010 at higher volumes."
+      },
+      "officialPricingUrl": "https://www.klaviyo.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 20,
+          "entryAnnualMonthlyUsd": 20,
+          "proMonthlyUsd": 25,
+          "proAnnualMonthlyUsd": 25,
+          "entryEmailCap": 5000,
+          "proEmailCap": 5000
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 30,
+          "entryAnnualMonthlyUsd": 30,
+          "proMonthlyUsd": 40,
+          "proAnnualMonthlyUsd": 40,
+          "entryEmailCap": 10000,
+          "proEmailCap": 10000
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 60,
+          "entryAnnualMonthlyUsd": 60,
+          "proMonthlyUsd": 80,
+          "proAnnualMonthlyUsd": 80,
+          "entryEmailCap": 25000,
+          "proEmailCap": 25000
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 100,
+          "entryAnnualMonthlyUsd": 100,
+          "proMonthlyUsd": 125,
+          "proAnnualMonthlyUsd": 125,
+          "entryEmailCap": 50000,
+          "proEmailCap": 50000
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 150,
+          "entryAnnualMonthlyUsd": 150,
+          "proMonthlyUsd": 185,
+          "proAnnualMonthlyUsd": 185,
+          "entryEmailCap": 100000,
+          "proEmailCap": 100000
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 350,
+          "entryAnnualMonthlyUsd": 350,
+          "proMonthlyUsd": 430,
+          "proAnnualMonthlyUsd": 430,
+          "entryEmailCap": 150000,
+          "proEmailCap": 150000
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 400,
+          "entryAnnualMonthlyUsd": 400,
+          "proMonthlyUsd": 490,
+          "proAnnualMonthlyUsd": 490,
+          "entryEmailCap": 250000,
+          "proEmailCap": 250000
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 720,
+          "entryAnnualMonthlyUsd": 720,
+          "proMonthlyUsd": 860,
+          "proAnnualMonthlyUsd": 860,
+          "entryEmailCap": 500000,
+          "proEmailCap": 500000
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 1380,
+          "entryAnnualMonthlyUsd": 1380,
+          "proMonthlyUsd": 1610,
+          "proAnnualMonthlyUsd": 1610,
+          "entryEmailCap": 1000000,
+          "proEmailCap": 1000000
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "kit",
+      "name": "Kit (ConvertKit)",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Creator",
+      "proPlanName": "Creator Pro",
+      "annualDiscountPct": 17,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 10000,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": false,
+        "notes": "Free Newsletter plan up to 10,000 subscribers with unlimited broadcasts, but no visual automations or sequences."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "medium",
+        "trapSummary": "Free plan includes 10k subscribers but locks automated sequences behind Creator ($39/mo at 1k, $139/mo at 10k). Paid newsletters pay 3.5% + $0.30 via Kit Commerce."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": false,
+        "perSmsUsUsd": 0.015,
+        "includedMonthlySmsOnPro": 0,
+        "note": "SMS marketing available as a paid add-on on Creator & Creator Pro."
+      },
+      "officialPricingUrl": "https://kit.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 39,
+          "entryAnnualMonthlyUsd": 32.5,
+          "proMonthlyUsd": 79,
+          "proAnnualMonthlyUsd": 65.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 39,
+          "entryAnnualMonthlyUsd": 32.5,
+          "proMonthlyUsd": 79,
+          "proAnnualMonthlyUsd": 65.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 59,
+          "entryAnnualMonthlyUsd": 49,
+          "proMonthlyUsd": 109,
+          "proAnnualMonthlyUsd": 91,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 89,
+          "entryAnnualMonthlyUsd": 74,
+          "proMonthlyUsd": 139,
+          "proAnnualMonthlyUsd": 116,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 139,
+          "entryAnnualMonthlyUsd": 116,
+          "proMonthlyUsd": 189,
+          "proAnnualMonthlyUsd": 157,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 159,
+          "entryAnnualMonthlyUsd": 132,
+          "proMonthlyUsd": 219,
+          "proAnnualMonthlyUsd": 182,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 199,
+          "entryAnnualMonthlyUsd": 166,
+          "proMonthlyUsd": 279,
+          "proAnnualMonthlyUsd": 232,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 379,
+          "entryAnnualMonthlyUsd": 316,
+          "proMonthlyUsd": 519,
+          "proAnnualMonthlyUsd": 432,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 679,
+          "entryAnnualMonthlyUsd": 566,
+          "proMonthlyUsd": 899,
+          "proAnnualMonthlyUsd": 749,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "beehiiv",
+      "name": "Beehiiv",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Lite (formerly Scale)",
+      "proPlanName": "Pro (formerly Max)",
+      "annualDiscountPct": 16,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 2500,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": false,
+        "notes": "Free up to 2,500 subscribers with unlimited email sends, custom website, and recommendation network."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "low",
+        "trapSummary": "0% platform revenue cut (only standard Stripe fees apply), but Lite caps at 100k subscribers and removes Beehiiv branding only on Pro."
+      },
+      "smsAddon": {
+        "available": false,
+        "requiresProTier": false,
+        "perSmsUsUsd": null,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Email and web publication platform; native SMS marketing not included."
+      },
+      "officialPricingUrl": "https://www.beehiiv.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 59,
+          "entryAnnualMonthlyUsd": 49,
+          "proMonthlyUsd": 109,
+          "proAnnualMonthlyUsd": 95,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 59,
+          "entryAnnualMonthlyUsd": 49,
+          "proMonthlyUsd": 109,
+          "proAnnualMonthlyUsd": 95,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 59,
+          "entryAnnualMonthlyUsd": 49,
+          "proMonthlyUsd": 109,
+          "proAnnualMonthlyUsd": 95,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 109,
+          "entryAnnualMonthlyUsd": 95,
+          "proMonthlyUsd": 199,
+          "proAnnualMonthlyUsd": 169,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 139,
+          "entryAnnualMonthlyUsd": 119,
+          "proMonthlyUsd": 239,
+          "proAnnualMonthlyUsd": 199,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 159,
+          "entryAnnualMonthlyUsd": 139,
+          "proMonthlyUsd": 279,
+          "proAnnualMonthlyUsd": 239,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 199,
+          "entryAnnualMonthlyUsd": 169,
+          "proMonthlyUsd": 349,
+          "proAnnualMonthlyUsd": 299,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 299,
+          "entryAnnualMonthlyUsd": 249,
+          "proMonthlyUsd": 469,
+          "proAnnualMonthlyUsd": 399,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 469,
+          "entryAnnualMonthlyUsd": 399,
+          "proMonthlyUsd": 699,
+          "proAnnualMonthlyUsd": 599,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "mailerlite",
+      "name": "MailerLite",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Comfort (formerly Growing Business)",
+      "proPlanName": "Power (formerly Advanced)",
+      "annualDiscountPct": 10,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 500,
+        "monthlyEmails": 12000,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": true,
+        "notes": "Free plan covers up to 500 subscribers and 12,000 monthly emails with basic automations."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "low",
+        "trapSummary": "Free plan dropped from 1,000 to 500 subscribers; Comfort caps monthly sends at 10x subscribers unless you upgrade to Power."
+      },
+      "smsAddon": {
+        "available": false,
+        "requiresProTier": false,
+        "perSmsUsUsd": null,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Focused on email, landing pages, and digital products without native bulk SMS."
+      },
+      "officialPricingUrl": "https://www.mailerlite.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 12,
+          "entryAnnualMonthlyUsd": 10.8,
+          "proMonthlyUsd": 25,
+          "proAnnualMonthlyUsd": 22.5,
+          "entryEmailCap": 5000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 19,
+          "entryAnnualMonthlyUsd": 17.1,
+          "proMonthlyUsd": 39,
+          "proAnnualMonthlyUsd": 35.1,
+          "entryEmailCap": 10000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 33,
+          "entryAnnualMonthlyUsd": 29.7,
+          "proMonthlyUsd": 49,
+          "proAnnualMonthlyUsd": 44.1,
+          "entryEmailCap": 25000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 49,
+          "entryAnnualMonthlyUsd": 44.1,
+          "proMonthlyUsd": 69,
+          "proAnnualMonthlyUsd": 62.1,
+          "entryEmailCap": 50000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 89,
+          "entryAnnualMonthlyUsd": 80.1,
+          "proMonthlyUsd": 129,
+          "proAnnualMonthlyUsd": 116.1,
+          "entryEmailCap": 100000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 129,
+          "entryAnnualMonthlyUsd": 116.1,
+          "proMonthlyUsd": 179,
+          "proAnnualMonthlyUsd": 161.1,
+          "entryEmailCap": 150000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 179,
+          "entryAnnualMonthlyUsd": 161.1,
+          "proMonthlyUsd": 239,
+          "proAnnualMonthlyUsd": 215.1,
+          "entryEmailCap": 250000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 319,
+          "entryAnnualMonthlyUsd": 287.1,
+          "proMonthlyUsd": 389,
+          "proAnnualMonthlyUsd": 350.1,
+          "entryEmailCap": 500000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 439,
+          "entryAnnualMonthlyUsd": 395.1,
+          "proMonthlyUsd": 489,
+          "proAnnualMonthlyUsd": 440.1,
+          "entryEmailCap": 1000000,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "brevo",
+      "name": "Brevo",
+      "pricingModel": "send_volume_tiered",
+      "entryPlanName": "Starter",
+      "proPlanName": "Standard (Business)",
+      "annualDiscountPct": 10,
+      "unsubscribedContactRule": "ignored_send_based",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 100000,
+        "monthlyEmails": 9000,
+        "dailyEmailCap": 300,
+        "brandedFooter": true,
+        "automationsIncluded": true,
+        "notes": "Free up to 100,000 contacts with a strict 300 emails/day cap (~9,000/mo) and Brevo branding."
+      },
+      "overagePolicy": {
+        "type": "hard_cap",
+        "overagePer1000Usd": 1.5,
+        "trapSeverity": "low",
+        "trapSummary": "5,000-email Starter plan includes only 500 contacts; 10k+ tiers unlock 100k\u2013500k contacts. Removing Brevo branding on Starter costs extra unless you choose Standard."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": false,
+        "perSmsUsUsd": 0.015,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Pay-as-you-go SMS & WhatsApp credits (~$0.015/US SMS) with no monthly SMS seat fee."
+      },
+      "officialPricingUrl": "https://www.brevo.com/pricing/",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 9,
+          "entryAnnualMonthlyUsd": 8.1,
+          "proMonthlyUsd": 18,
+          "proAnnualMonthlyUsd": 16.2,
+          "entryEmailCap": 5000,
+          "proEmailCap": 5000
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 9,
+          "entryAnnualMonthlyUsd": 8.1,
+          "proMonthlyUsd": 18,
+          "proAnnualMonthlyUsd": 16.2,
+          "entryEmailCap": 5000,
+          "proEmailCap": 5000
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 17,
+          "entryAnnualMonthlyUsd": 15.3,
+          "proMonthlyUsd": 35,
+          "proAnnualMonthlyUsd": 31.5,
+          "entryEmailCap": 10000,
+          "proEmailCap": 10000
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 32,
+          "entryAnnualMonthlyUsd": 28.8,
+          "proMonthlyUsd": 69,
+          "proAnnualMonthlyUsd": 62.1,
+          "entryEmailCap": 20000,
+          "proEmailCap": 20000
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 41.4,
+          "proMonthlyUsd": 89,
+          "proAnnualMonthlyUsd": 80.1,
+          "entryEmailCap": 40000,
+          "proEmailCap": 40000
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 64,
+          "entryAnnualMonthlyUsd": 57.6,
+          "proMonthlyUsd": 109,
+          "proAnnualMonthlyUsd": 98.1,
+          "entryEmailCap": 60000,
+          "proEmailCap": 60000
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 82,
+          "entryAnnualMonthlyUsd": 73.8,
+          "proMonthlyUsd": 139,
+          "proAnnualMonthlyUsd": 125.1,
+          "entryEmailCap": 100000,
+          "proEmailCap": 100000
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 249,
+          "proAnnualMonthlyUsd": 224.1,
+          "entryEmailCap": null,
+          "proEmailCap": 250000
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 429,
+          "proAnnualMonthlyUsd": 386.1,
+          "entryEmailCap": null,
+          "proEmailCap": 500000
+        }
+      ],
+      "sendVolumeTiers": [
+        {
+          "monthlyEmails": 5000,
+          "starterMonthlyUsd": 9,
+          "standardMonthlyUsd": 18,
+          "maxContactsStarter": 500,
+          "maxContactsStandard": 500
+        },
+        {
+          "monthlyEmails": 10000,
+          "starterMonthlyUsd": 17,
+          "standardMonthlyUsd": 35,
+          "maxContactsStarter": 100000,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 20000,
+          "starterMonthlyUsd": 32,
+          "standardMonthlyUsd": 69,
+          "maxContactsStarter": 500000,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 40000,
+          "starterMonthlyUsd": 46,
+          "standardMonthlyUsd": 89,
+          "maxContactsStarter": 500000,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 60000,
+          "starterMonthlyUsd": 64,
+          "standardMonthlyUsd": 109,
+          "maxContactsStarter": 500000,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 100000,
+          "starterMonthlyUsd": 82,
+          "standardMonthlyUsd": 139,
+          "maxContactsStarter": 500000,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 250000,
+          "starterMonthlyUsd": null,
+          "standardMonthlyUsd": 249,
+          "maxContactsStarter": null,
+          "maxContactsStandard": 500000
+        },
+        {
+          "monthlyEmails": 500000,
+          "starterMonthlyUsd": null,
+          "standardMonthlyUsd": 429,
+          "maxContactsStarter": null,
+          "maxContactsStandard": 500000
+        }
+      ]
+    },
+    {
+      "slug": "systeme-io",
+      "name": "Systeme.io",
+      "pricingModel": "all_in_one_tiered",
+      "entryPlanName": "Startup / Webinar",
+      "proPlanName": "Unlimited",
+      "annualDiscountPct": 17,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 2000,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": true,
+        "notes": "Free plan includes up to 2,000 contacts, unlimited emails, 3 sales funnels, and 1 automation workflow."
+      },
+      "overagePolicy": {
+        "type": "hard_cap",
+        "overagePer1000Usd": null,
+        "trapSeverity": "low",
+        "trapSummary": "No per-contact overage fees; moving from 5,000 to 10,000 requires Webinar ($47/mo), and 10,001+ jumps to Unlimited ($97/mo)."
+      },
+      "smsAddon": {
+        "available": false,
+        "requiresProTier": false,
+        "perSmsUsUsd": null,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Email and funnel suite without native SMS marketing."
+      },
+      "officialPricingUrl": "https://systeme.io/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 0,
+          "entryAnnualMonthlyUsd": 0,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 0,
+          "entryAnnualMonthlyUsd": 0,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 17,
+          "entryAnnualMonthlyUsd": 14.2,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 17,
+          "entryAnnualMonthlyUsd": 14.2,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 47,
+          "entryAnnualMonthlyUsd": 39.2,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 97,
+          "entryAnnualMonthlyUsd": 80.8,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 97,
+          "entryAnnualMonthlyUsd": 80.8,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 97,
+          "entryAnnualMonthlyUsd": 80.8,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 97,
+          "entryAnnualMonthlyUsd": 80.8,
+          "proMonthlyUsd": 97,
+          "proAnnualMonthlyUsd": 80.8,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "flodesk",
+      "name": "Flodesk",
+      "pricingModel": "flat_rate",
+      "entryPlanName": "Email Plan (Flat Rate)",
+      "proPlanName": "Everything Plan (Email + Checkout)",
+      "annualDiscountPct": 17,
+      "unsubscribedContactRule": "ignored_send_based",
+      "freeTier": {
+        "available": false,
+        "maxContacts": null,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": false,
+        "automationsIncluded": false,
+        "notes": "14-day free trial (free landing pages/forms tier exists without email sending)."
+      },
+      "overagePolicy": {
+        "type": "unlimited",
+        "overagePer1000Usd": 0,
+        "trapSeverity": "low",
+        "trapSummary": "Zero subscriber scaling trap\u2014your bill is identical at 1,000 or 100,000 subscribers, though beginners under 1,000 pay more than MailerLite/Brevo."
+      },
+      "smsAddon": {
+        "available": false,
+        "requiresProTier": false,
+        "perSmsUsUsd": null,
+        "includedMonthlySmsOnPro": 0,
+        "note": "Email and visual checkout platform without SMS marketing."
+      },
+      "officialPricingUrl": "https://flodesk.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 46,
+          "entryAnnualMonthlyUsd": 38,
+          "proMonthlyUsd": 99,
+          "proAnnualMonthlyUsd": 79,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "omnisend",
+      "name": "Omnisend",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Standard",
+      "proPlanName": "Pro (Unlimited Emails)",
+      "annualDiscountPct": 0,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 250,
+        "monthlyEmails": 500,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": true,
+        "notes": "Free plan up to 250 contacts, 500 emails/mo, and 500 web push notifications."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "medium",
+        "trapSummary": "SMS marketing is locked to the Pro plan, and Standard caps sends at 12x your contact bracket."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": true,
+        "perSmsUsUsd": 0.008,
+        "includedMonthlySmsOnPro": 1000,
+        "note": "Pro plan includes bonus monthly SMS credits equal to the Pro plan price; additional US SMS ~$0.007\u2013$0.009."
+      },
+      "officialPricingUrl": "https://www.omnisend.com/pricing/",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 16,
+          "entryAnnualMonthlyUsd": 16,
+          "proMonthlyUsd": 59,
+          "proAnnualMonthlyUsd": 59,
+          "entryEmailCap": 6000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 20,
+          "entryAnnualMonthlyUsd": 20,
+          "proMonthlyUsd": 59,
+          "proAnnualMonthlyUsd": 59,
+          "entryEmailCap": 12000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 44,
+          "entryAnnualMonthlyUsd": 44,
+          "proMonthlyUsd": 59,
+          "proAnnualMonthlyUsd": 59,
+          "entryEmailCap": 30000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 81,
+          "entryAnnualMonthlyUsd": 81,
+          "proMonthlyUsd": 90,
+          "proAnnualMonthlyUsd": 90,
+          "entryEmailCap": 60000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 132,
+          "entryAnnualMonthlyUsd": 132,
+          "proMonthlyUsd": 150,
+          "proAnnualMonthlyUsd": 150,
+          "entryEmailCap": 120000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 207,
+          "entryAnnualMonthlyUsd": 207,
+          "proMonthlyUsd": 348,
+          "proAnnualMonthlyUsd": 348,
+          "entryEmailCap": 180000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 282,
+          "entryAnnualMonthlyUsd": 282,
+          "proMonthlyUsd": 400,
+          "proAnnualMonthlyUsd": 400,
+          "entryEmailCap": 300000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 413,
+          "entryAnnualMonthlyUsd": 413,
+          "proMonthlyUsd": 715,
+          "proAnnualMonthlyUsd": 715,
+          "entryEmailCap": 600000,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 900,
+          "entryAnnualMonthlyUsd": 900,
+          "proMonthlyUsd": 1334,
+          "proAnnualMonthlyUsd": 1334,
+          "entryEmailCap": 1200000,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "activecampaign",
+      "name": "ActiveCampaign",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Starter",
+      "proPlanName": "Plus / Pro",
+      "annualDiscountPct": 20,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": false,
+        "maxContacts": null,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": false,
+        "automationsIncluded": false,
+        "notes": "14-day free trial only; no permanent free tier."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "high",
+        "trapSummary": "Starter restricts automations to 5 actions with no branching and disappears above 10k/25k contacts, forcing Plus ($609/mo annual at 50k) or Pro ($969/mo annual at 50k)."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": true,
+        "perSmsUsUsd": 0.02,
+        "includedMonthlySmsOnPro": 0,
+        "note": "SMS marketing available as paid add-on on Plus/Pro tiers."
+      },
+      "officialPricingUrl": "https://www.activecampaign.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 19,
+          "entryAnnualMonthlyUsd": 15,
+          "proMonthlyUsd": 61,
+          "proAnnualMonthlyUsd": 49,
+          "entryEmailCap": 5000,
+          "proEmailCap": 5000
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 19,
+          "entryAnnualMonthlyUsd": 15,
+          "proMonthlyUsd": 61,
+          "proAnnualMonthlyUsd": 49,
+          "entryEmailCap": 10000,
+          "proEmailCap": 10000
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 49,
+          "entryAnnualMonthlyUsd": 39,
+          "proMonthlyUsd": 119,
+          "proAnnualMonthlyUsd": 95,
+          "entryEmailCap": 25000,
+          "proEmailCap": 25000
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 99,
+          "entryAnnualMonthlyUsd": 79,
+          "proMonthlyUsd": 181,
+          "proAnnualMonthlyUsd": 145,
+          "entryEmailCap": 50000,
+          "proEmailCap": 50000
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 186,
+          "entryAnnualMonthlyUsd": 149,
+          "proMonthlyUsd": 236,
+          "proAnnualMonthlyUsd": 189,
+          "entryEmailCap": 100000,
+          "proEmailCap": 100000
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 374,
+          "proAnnualMonthlyUsd": 299,
+          "entryEmailCap": null,
+          "proEmailCap": 150000
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": 299,
+          "proMonthlyUsd": 611,
+          "proAnnualMonthlyUsd": 489,
+          "entryEmailCap": null,
+          "proEmailCap": 250000
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 761,
+          "proAnnualMonthlyUsd": 609,
+          "entryEmailCap": null,
+          "proEmailCap": 500000
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": 1199,
+          "proAnnualMonthlyUsd": 959,
+          "entryEmailCap": null,
+          "proEmailCap": 1000000
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "constant-contact",
+      "name": "Constant Contact",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Lite",
+      "proPlanName": "Standard",
+      "annualDiscountPct": 15,
+      "unsubscribedContactRule": "billed",
+      "freeTier": {
+        "available": false,
+        "maxContacts": null,
+        "monthlyEmails": null,
+        "dailyEmailCap": null,
+        "brandedFooter": false,
+        "automationsIncluded": false,
+        "notes": "14-day free trial only; no ongoing free tier."
+      },
+      "overagePolicy": {
+        "type": "per_1000",
+        "overagePer1000Usd": 2,
+        "trapSeverity": "medium",
+        "trapSummary": "Sending beyond your 10x/12x monthly multiplier automatically incurs $0.002/email ($2 per 1,000 emails) overage charges."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": false,
+        "perSmsUsUsd": 0.015,
+        "includedMonthlySmsOnPro": 0,
+        "note": "SMS add-on starts at $10/mo for 500 messages (500 included on Premium)."
+      },
+      "officialPricingUrl": "https://www.constantcontact.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 12,
+          "entryAnnualMonthlyUsd": 10.2,
+          "proMonthlyUsd": 35,
+          "proAnnualMonthlyUsd": 29.8,
+          "entryEmailCap": 5000,
+          "proEmailCap": 6000
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 30,
+          "entryAnnualMonthlyUsd": 25.5,
+          "proMonthlyUsd": 55,
+          "proAnnualMonthlyUsd": 46.8,
+          "entryEmailCap": 10000,
+          "proEmailCap": 12000
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 50,
+          "entryAnnualMonthlyUsd": 42.5,
+          "proMonthlyUsd": 75,
+          "proAnnualMonthlyUsd": 63.8,
+          "entryEmailCap": 25000,
+          "proEmailCap": 30000
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 80,
+          "entryAnnualMonthlyUsd": 68,
+          "proMonthlyUsd": 110,
+          "proAnnualMonthlyUsd": 93.5,
+          "entryEmailCap": 50000,
+          "proEmailCap": 60000
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 120,
+          "entryAnnualMonthlyUsd": 102,
+          "proMonthlyUsd": 160,
+          "proAnnualMonthlyUsd": 136,
+          "entryEmailCap": 100000,
+          "proEmailCap": 120000
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 200,
+          "entryAnnualMonthlyUsd": 170,
+          "proMonthlyUsd": 230,
+          "proAnnualMonthlyUsd": 195.5,
+          "entryEmailCap": 150000,
+          "proEmailCap": 180000
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 280,
+          "entryAnnualMonthlyUsd": 238,
+          "proMonthlyUsd": 310,
+          "proAnnualMonthlyUsd": 263.5,
+          "entryEmailCap": 250000,
+          "proEmailCap": 300000
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 430,
+          "entryAnnualMonthlyUsd": 365.5,
+          "proMonthlyUsd": 460,
+          "proAnnualMonthlyUsd": 391,
+          "entryEmailCap": 500000,
+          "proEmailCap": 600000
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": null,
+          "entryAnnualMonthlyUsd": null,
+          "proMonthlyUsd": null,
+          "proAnnualMonthlyUsd": null,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    },
+    {
+      "slug": "getresponse",
+      "name": "GetResponse",
+      "pricingModel": "contact_tiered",
+      "entryPlanName": "Starter",
+      "proPlanName": "Marketer",
+      "annualDiscountPct": 18,
+      "unsubscribedContactRule": "free_suppressed",
+      "freeTier": {
+        "available": true,
+        "maxContacts": 500,
+        "monthlyEmails": 2500,
+        "dailyEmailCap": null,
+        "brandedFooter": true,
+        "automationsIncluded": false,
+        "notes": "Free plan covers up to 500 contacts and 2,500 monthly newsletters."
+      },
+      "overagePolicy": {
+        "type": "auto_upgrade",
+        "overagePer1000Usd": null,
+        "trapSeverity": "low",
+        "trapSummary": "Unlimited email sends avoid send-multiplier overages, though Starter allows only 1 active automation workflow."
+      },
+      "smsAddon": {
+        "available": true,
+        "requiresProTier": true,
+        "perSmsUsUsd": 0.015,
+        "includedMonthlySmsOnPro": 0,
+        "note": "SMS marketing available on higher enterprise/custom automation bundles."
+      },
+      "officialPricingUrl": "https://www.getresponse.com/pricing",
+      "tiers": [
+        {
+          "bracket": 500,
+          "entryMonthlyUsd": 19,
+          "entryAnnualMonthlyUsd": 15.6,
+          "proMonthlyUsd": 59,
+          "proAnnualMonthlyUsd": 48.4,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 1000,
+          "entryMonthlyUsd": 19,
+          "entryAnnualMonthlyUsd": 15.6,
+          "proMonthlyUsd": 59,
+          "proAnnualMonthlyUsd": 48.4,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 2500,
+          "entryMonthlyUsd": 29,
+          "entryAnnualMonthlyUsd": 23.8,
+          "proMonthlyUsd": 69,
+          "proAnnualMonthlyUsd": 56.6,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 5000,
+          "entryMonthlyUsd": 54,
+          "entryAnnualMonthlyUsd": 44.3,
+          "proMonthlyUsd": 95,
+          "proAnnualMonthlyUsd": 77.9,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 10000,
+          "entryMonthlyUsd": 79,
+          "entryAnnualMonthlyUsd": 64.8,
+          "proMonthlyUsd": 114,
+          "proAnnualMonthlyUsd": 93.5,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 15000,
+          "entryMonthlyUsd": 119,
+          "entryAnnualMonthlyUsd": 97.6,
+          "proMonthlyUsd": 159,
+          "proAnnualMonthlyUsd": 130.4,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 25000,
+          "entryMonthlyUsd": 174,
+          "entryAnnualMonthlyUsd": 142.7,
+          "proMonthlyUsd": 215,
+          "proAnnualMonthlyUsd": 176.3,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 50000,
+          "entryMonthlyUsd": 299,
+          "entryAnnualMonthlyUsd": 245.2,
+          "proMonthlyUsd": 359,
+          "proAnnualMonthlyUsd": 294.4,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        },
+        {
+          "bracket": 100000,
+          "entryMonthlyUsd": 539,
+          "entryAnnualMonthlyUsd": 442,
+          "proMonthlyUsd": 599,
+          "proAnnualMonthlyUsd": 491.2,
+          "entryEmailCap": null,
+          "proEmailCap": null
+        }
+      ],
+      "sendVolumeTiers": []
+    }
+  ],
+  "substackModel": {
+    "name": "Substack",
+    "platformFeePct": 0.1,
+    "stripeFeePct": 0.029,
+    "stripeFixedUsd": 0.3,
+    "stripeRecurringPct": 0.007,
+    "customDomainOneTimeUsd": 50,
+    "summary": "Substack charges $0/mo base subscription regardless of free list size, but takes a permanent 10% cut of all paid newsletter revenue on top of Stripe processing (2.9% + $0.30 + 0.7% recurring billing)."
+  }
+}

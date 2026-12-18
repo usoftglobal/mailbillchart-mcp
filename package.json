@@ -1,0 +1,58 @@
+{
+  "name": "mailbillchart-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for email sending cost comparison across Resend, Postmark, SendGrid, Mailgun, Amazon SES, Brevo, and 12 email marketing & newsletter platforms. Backed by MailBillChart.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "mailbillchart-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/mailbillchart-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mailbillchart",
+    "email-pricing",
+    "resend",
+    "postmark",
+    "sendgrid",
+    "mailgun",
+    "amazon-ses",
+    "brevo",
+    "transactional-email",
+    "newsletter-pricing",
+    "cli"
+  ],
+  "homepage": "https://mailbillchart.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/mailbillchart-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/mailbillchart-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}

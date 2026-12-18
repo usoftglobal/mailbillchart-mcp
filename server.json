@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/mailbillchart-mcp",
+  "title": "MailBillChart Email Platform Cost Comparison MCP",
+  "description": "Compare monthly transactional email API costs (Resend, Postmark, SendGrid, Mailgun, Amazon SES, Brevo), email marketing subscriber bills with unsubscribed-contact traps, and Substack vs. Beehiiv/Kit break-even.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mailbillchart.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/mailbillchart-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mailbillchart-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
